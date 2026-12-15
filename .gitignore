@@ -1,0 +1,18 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+# Copyright 2026ff novatechflow (Alexander Alten)
+# SPDX-License-Identifier: PolyForm-Shield-1.0.0
+.DS_Store
+# built binary
+/polydisplayd
+/polydisplay
+/polydisplayd.exe
+# toolchain dropped by install.sh when Go is missing
+/.go/
+# runtime logs, incl. the dated rolls (polydisplay.log.YYYY-MM-DD)
+*.log
+*.log.*
+# live kiosk state (wallet, local watchlist). never commit.
+/config.json
+/config.json.tmp
+# local env (copy from .env.example); POLYDISPLAY_ASSETS lives here
+/.env
